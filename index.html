@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="萌寵毛線動物飾品，把愛編成看得見的陪伴。">
+  <title>萌寵毛線動物飾品｜把愛編成看得見的陪伴</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#4d4035; --brown:#897260; --terracotta:#b38b67; --orange:#c9a47b; --cream:#f5eee3; --paper:#fffcf6; --line:#e5d8c8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:"Noto Sans TC",sans-serif; line-height:1.7; }
+    a { color:inherit; text-decoration:none; }
+    .container { width:min(1160px, calc(100% - 40px)); margin:auto; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:.82rem; letter-spacing:.18em; color:#a47d5c; font-weight:700; }
+    .eyebrow::before { content:""; width:28px; height:1px; background:currentColor; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:14px 24px; border-radius:999px; background:#a98463; color:#fffdf9; font-weight:700; box-shadow:0 10px 23px #7b5c3c2b; transition:.2s ease; }
+    .button:hover { transform:translateY(-2px); background:#8d6d50; }
+    .button.arrow::after { content:"→"; font-size:1.25rem; line-height:1; }
+    header { position:absolute; z-index:2; top:0; width:100%; padding:20px 0; }
+    .nav { display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-family:"Playfair Display","Noto Sans TC",serif; font-weight:700; letter-spacing:.03em; font-size:1.05rem; }
+    .brand small { display:block; margin-top:-4px; font-family:"Noto Sans TC",sans-serif; font-size:.62rem; letter-spacing:.2em; color:#a78b73; }
+    .nav-link { font-size:.9rem; font-weight:700; border-bottom:1px solid var(--ink); }
+    .hero { min-height:760px; display:grid; align-items:center; padding:120px 0 60px; position:relative; overflow:hidden; }
+    .hero::before { content:""; position:absolute; width:630px; height:630px; border-radius:50%; right:-250px; top:40px; background:#e8d9c3; opacity:.72; }
+    .hero-grid { position:relative; display:grid; grid-template-columns:.82fr 1.18fr; gap:30px; align-items:center; }
+    h1 { font-family:"Playfair Display","Noto Sans TC",serif; font-weight:700; font-size:clamp(2.75rem,5.6vw,5.5rem); line-height:1.15; letter-spacing:.02em; margin:15px 0 24px; }
+    h1 em { color:var(--terracotta); font-style:normal; display:block; }
+    .hero p { max-width:460px; font-size:1.04rem; color:#715145; margin:0 0 30px; }
+    .hero-visual { position:relative; }
+    .hero-visual img { display:block; width:100%; border-radius:32px; mix-blend-mode:multiply; }
+    .round-stamp { position:absolute; right:4%; bottom:5%; width:130px; height:130px; padding:17px; display:grid; place-content:center; border-radius:50%; text-align:center; background:#fff7ee; outline:1px dashed var(--terracotta); outline-offset:-8px; color:var(--terracotta); font-size:.83rem; font-weight:700; line-height:1.45; transform:rotate(10deg); }
+    .intro { background:#d9c6af; color:#493d33; padding:88px 0; text-align:center; }
+    .intro p { max-width:830px; margin:20px auto 0; font-size:clamp(1.1rem,2vw,1.45rem); line-height:2.05; font-weight:500; }
+    .intro .eyebrow { color:#816650; }
+    .section { padding:110px 0; }
+    .section-heading { max-width:650px; margin-bottom:46px; }
+    h2 { margin:9px 0 0; font-family:"Playfair Display","Noto Sans TC",serif; font-size:clamp(2rem,3.7vw,3.4rem); line-height:1.25; }
+    .section-heading p { color:#80675c; margin:13px 0 0; }
+    .story { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .story-image { position:relative; }
+    .story-image img { display:block; width:100%; border-radius:18px; }
+    .story-image::before { content:""; position:absolute; width:100%; height:100%; border:1px solid #bda387; border-radius:18px; transform:translate(14px,14px); z-index:-1; }
+    .story-copy p { color:#735b50; font-size:1.04rem; }
+    .features { list-style:none; padding:0; margin:28px 0 0; display:grid; gap:16px; }
+    .features li { display:grid; grid-template-columns:42px 1fr; gap:15px; align-items:start; }
+    .number { width:36px; height:36px; display:grid; place-items:center; background:#eadcc9; border-radius:50%; color:#8d6d50; font-family:"Playfair Display",serif; font-weight:700; }
+    .features b { display:block; font-size:1.02rem; }
+    .features span { display:block; color:#846b5f; font-size:.9rem; margin-top:2px; }
+    .uses { background:#ebe1d4; }
+    .use-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:34px; }
+    .use-card { background:var(--paper); overflow:hidden; border-radius:20px; box-shadow:0 12px 30px #81503914; }
+    .use-card img { display:block; width:100%; aspect-ratio:1/1; object-fit:cover; }
+    .use-card div { padding:22px 24px 25px; }
+    .use-card h3 { margin:0 0 4px; font-size:1.23rem; }
+    .use-card p { margin:0; color:#846b5f; font-size:.93rem; }
+    .quote { min-height:100%; border-radius:20px; padding:50px; background:linear-gradient(135deg,#c9b39a,#9b8064); color:#fffdf9; display:flex; flex-direction:column; justify-content:center; }
+    .quote blockquote { margin:0; font-family:"Playfair Display","Noto Sans TC",serif; font-size:clamp(1.6rem,3vw,2.45rem); line-height:1.55; }
+    .quote p { margin:24px 0 0; opacity:.85; }
+    .gift { display:grid; grid-template-columns:1.1fr .9fr; gap:55px; align-items:center; }
+    .gift-image img { display:block; width:100%; border-radius:22px; }
+    .gift-copy p { color:#735b50; font-size:1.04rem; }
+    .gift-copy .button { margin-top:15px; }
+    footer { padding:42px 0; text-align:center; background:#68594b; color:#f8f0e5; font-size:.82rem; }
+    footer .brand { color:#fffdf9; margin-bottom:12px; }
+    @media (max-width:760px) { .container { width:min(100% - 32px, 560px); } header { padding:15px 0; } .nav-link { font-size:.82rem; } .hero { min-height:auto; padding:110px 0 55px; } .hero-grid,.story,.gift,.use-grid { grid-template-columns:1fr; } .hero-copy { text-align:center; } .hero p { margin-left:auto; margin-right:auto; } .hero-visual { margin-top:5px; } .round-stamp { width:104px; height:104px; font-size:.69rem; } .section { padding:72px 0; } .intro { padding:68px 0; } .story { gap:38px; } .story-image { max-width:500px; margin:auto; } .story-image::before { transform:translate(9px,9px); } .quote { min-height:300px; padding:36px; } .use-grid { gap:22px; } .use-card:first-child { max-width:480px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">Handmade Animals<small>made with warmth</small></a>
+      <a class="nav-link" href="https://biosony.com.tw/shop/handmade-animals/" target="_blank" rel="noopener">前往商城 ↗</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">HANDMADE PET CHARMS</span>
+          <h1>把喜歡的毛孩子，<em>戴在身邊。</em></h1>
+          <p>狗狗的忠誠、貓咪的慵懶、鳥兒的輕盈與小熊的溫暖，編成一件可隨身珍藏的療癒小物。</p>
+          <a class="button arrow" href="https://biosony.com.tw/shop/handmade-animals/" target="_blank" rel="noopener">探索萌寵飾品</a>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/hero-animals.png" alt="多款手作毛線與羊毛氈動物吊飾">
+          <div class="round-stamp">一針一線<br>編織陪伴</div>
+        </div>
+      </div>
+    </section>
+    <section class="intro">
+      <div class="container">
+        <span class="eyebrow">A LITTLE LOVE, TO GO</span>
+        <p>不只是飾品，更是一份有溫度的精品禮物。掛在包包、鑰匙、車內或家中角落，讓每個日常都有可愛相伴。</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container story">
+        <div class="story-image"><img src="assets/cockatiel-charm.png" alt="毛線玄鳳鸚鵡掛飾細節"></div>
+        <div class="story-copy">
+          <span class="eyebrow">THE HANDMADE DIFFERENCE</span>
+          <h2>可愛，值得被細緻對待。</h2>
+          <p>每一款萌寵毛線動物飾品皆由細緻手作完成。柔軟的線材、靈動的表情與溫潤質感，讓小小掛飾也有值得珍藏的精品感。</p>
+          <ul class="features">
+            <li><span class="number">01</span><div><b>獨一無二的表情</b><span>手作細節讓每一隻小動物都有自己的個性。</span></div></li>
+            <li><span class="number">02</span><div><b>輕巧，好掛也好送</b><span>為日常設計的小巧尺寸，隨手點綴就很有存在感。</span></div></li>
+            <li><span class="number">03</span><div><b>給懂得心意的人</b><span>將想念、祝福與陪伴，收進一份可愛的禮物裡。</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section uses">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">MAKE IT YOURS</span>
+          <h2>陪你出門，也陪你過生活。</h2>
+          <p>讓萌寵化身每天都看得見的小幸運。</p>
+        </div>
+        <div class="use-grid">
+          <article class="use-card"><img src="assets/black-cat-clip.jpg" alt="黑貓造型伸縮夾"><div><h3>工作桌上的小陪伴</h3><p>可愛造型伸縮夾，讓識別證與日常小物多一點溫度。</p></div></article>
+          <aside class="quote"><blockquote>「把愛，編成<br>看得見的陪伴。」</blockquote><p>送給愛寵物的朋友，也送給正在想念毛孩子的自己。</p></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container gift">
+        <div class="gift-copy">
+          <span class="eyebrow">A GIFT WITH A HEART</span>
+          <h2>送出的不只是可愛，是一份專屬心意。</h2>
+          <p>生日、紀念日或節日裡，挑一隻像他、也像你的毛孩子。願每次看見它時，都想起一段溫暖的回憶。</p>
+          <a class="button arrow" href="https://biosony.com.tw/shop/handmade-animals/" target="_blank" rel="noopener">挑選一份心意</a>
+        </div>
+        <div class="gift-image"><img src="assets/teddy-bag.png" alt="泰迪熊毛線吊飾掛在包包上"></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><div class="brand">Handmade Animals</div><div>萌寵毛線動物飾品 · 把愛，編成看得見的陪伴</div></div></footer>
+</body>
+</html>
